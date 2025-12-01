@@ -1,0 +1,178 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+header{
+    display: flex;
+    position: sticky;
+    top: 0px;
+}
+#head{
+    display: flex;
+    /* background-color: brown; */
+    justify-content: flex-start;
+    width: 50vw;
+    gap: 25px;
+     height: 60px;
+}
+#head1{
+    /* background-color: blueviolet; */
+    width: 50vw;
+    height: 60px;
+}
+nav a{
+    text-decoration: none;
+    font-weight:500;
+    font-size:40px;
+    font-family: inherit;
+    margin-left: 60px;
+    margin-top: 20px;
+    color: black;
+}
+#searchbox{
+    height: 45px;
+    width:250px;
+    border-radius: 18px;
+    border: transparent;
+    margin-top:7px;
+    background-color: aliceblue;
+    
+}
+
+#body{
+    display: flex;
+    width: 100vw;
+    height: 100vw;
+}
+#left{
+    width: 17vw;
+    /* background-color: crimson; */
+    display: flex;
+    justify-content: center;
+    height: 93vh;
+    position:sticky;
+    top:60px;
+
+}
+#mid{
+    width: 58vw;
+    /* background-color:blueviolet; */
+    display: flex;
+    justify-content: center;
+    overflow: auto;
+    
+
+}
+#right{
+    width: 25vw;
+    /* background-color: aquamarine; */
+    height:65vh ;
+    position: sticky;
+    top: 100px;
+    display: flex;
+    justify-content: center;
+}
+#midinner{
+    width: 90%;
+    /* background-color: darkred; */
+}
+#leftdiv{
+    /* background-color: chocolate; */
+    width: 80%;
+    /* height:100%; */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    margin-top: 50px;
+    row-gap: 15px;
+
+}
+div a{
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+    font-family: inherit;
+    
+}
+.d1{
+    height: 170px;
+    /* background-color: chartreuse; */
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    /* border:solid rgb(96, 87, 87) 0.1px; */
+   
+}
+.d11{
+    line-height: 25px;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    padding-left: 20px;
+}
+.c1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height:30px;
+
+}
+.c2{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+.d11{
+    
+    height: 25px;
+    padding-top: 30px;
+    height: 30px;
+}
+
+.c3{
+    height: 130px;
+    width: 180px;
+}
+#rightinner{
+    width:80%;
+    /* background-color: brown;  */
+    /* margin-top: 25px; */
+}
+#B1{
+    height: 35px;
+    width: 90px;
+    background-color: aliceblue;
+     border-radius: 20px;border: transparent;
+ }
+#B2{
+    height: 35px;
+    width: 120px;
+    border-radius: 20px;
+    border: transparent;background-color: aliceblue;
+}
+#B3{
+    height: 35px;
+    border-radius: 20px;
+    border: transparent;background-color: aliceblue;
+    
+}
+#B4{
+    height: 35px;
+    border-radius: 20px;
+    border: transparent;background-color: aliceblue;
+
+    
+}
+#B5{
+    height: 35px;border-radius: 20px;
+    border: transparent;background-color: aliceblue;
+    
+}
+#B6{
+    height: 35px;border-radius: 20px;
+    border: transparent;background-color: aliceblue;
+    
+}
+#B7{
+    height: 35px;border-radius: 20px;
+    border: transparent;background-color: aliceblue;
+    
+}
